@@ -17,7 +17,7 @@ Materiały z 4–5 grudnia 2026 r. Nazwy plików ujednolicono i pogrupowano wed�
 - [iis/iis-manager.png](iis/iis-manager.png)
 - [gpo/intranet-shortcut.png](gpo/intranet-shortcut.png)
 - [dns-dhcp/ipconfig.png](dns-dhcp/ipconfig.png)
-- [dns-dhcp/nslookup.png](dns-dhcp/nslookup.png)
+- [dns-dhcp/nslookup.png](dns-dhcp/nslookup.PNG)
 - [iscsi/iscsi-target.png](iscsi/iscsi-target.png)
 - [iscsi/vhdx-size.png](iscsi/vhdx-size.png)
 - [hyper-v/machines.png](hyper-v/machines.png)
