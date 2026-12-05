@@ -26,4 +26,4 @@ Zrzuty pokazują wejście do Sprzedaz i odmowę dla Ksiegowosc. Nie potwierdzaj�
 
 DFS ma zapewniać logiczną przestrzeń nazw niezależną od fizycznych ścieżek udziałów. Zrzut klienta pokazuje `Serwer > Novatech_dane` i `.DFSFolderLink`; sam nie dowodzi poprawnej konfiguracji celów DFS ani dostępu przez domenową ścieżkę UNC. Należy sprawdzić konsolę DFS Management i właściwe ścieżki. Nie wdrażano DFS Replication.
 
-[Zrzut klienta DFS](../screenshots/file-server-dfs/dfs-client.png)
+![Zrzut klienta DFS](../screenshots/file-server-dfs/dfs-client.png)
