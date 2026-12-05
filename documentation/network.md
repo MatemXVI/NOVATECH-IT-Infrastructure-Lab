@@ -34,4 +34,6 @@ nslookup dc01.novatech.test
 nslookup 192.168.0.1
 ```
 
-Wynik odwrotnego zapytania i opcje DHCP wymagają dodatkowego potwierdzenia.
+![nslookup](../screenshots/dns-dhcp/nslookup.png)
+
+Powyższy zrzut ekranu wykazuje poprawnośc konfiguracji rekordu A i PTR w DNS,
