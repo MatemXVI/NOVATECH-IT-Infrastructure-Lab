@@ -4,6 +4,10 @@ W IIS na DC01 uruchomiono Default Web Site dostępny dla klienta przez `http://i
 
 ![IIS](../screenshots/iis/iis-manager.png)
 
+Użytkownik może mieć dostęp do intranetu przez skrót na Pulpicie. 
+
+![IIS](../screenshots/gpo/intranet-shortcut.png)
+
 ![Klient](../screenshots/iis/intranet-client.png)
 
 Połączenie HTTP nie jest szyfrowane (widoczne ostrzeżenie przeglądarki). HTTPS, uwierzytelnianie i treść biznesowa nie zostały wdrożone ani zweryfikowane. W produkcji wymagałyby osobnego projektu.
